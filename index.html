@@ -1,0 +1,1362 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f1e8"><title>WishVerse — Make a birthday worth opening</title><meta name="description" content="Create a personal interactive birthday experience, free and private."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%232d4c3c'/%3E%3Cpath d='M32 8 37 26 56 32 37 38 32 56 26 38 8 32 26 26Z' fill='%23f8d46b'/%3E%3C/svg%3E">
+<style id="studio-css">
+*{box-sizing:border-box}body{margin:0;background:#f5f1e8;color:#252b23;font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b87731;outline-offset:3px}button{color:inherit}.top{max-width:1440px;margin:auto;padding:22px 38px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dcd8cd;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;letter-spacing:-1.2px}.brand-mark{width:33px;height:33px;background:#294c38;color:#f8d46b;display:grid;place-items:center;border-radius:50%;font-size:23px}.topnote{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#62695d}.quiet,.primary,.subtle{border:1px solid #c9c9ba;padding:10px 15px;border-radius:6px;background:transparent;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:7px}.primary{background:#294c38;color:#fff;border-color:#294c38}.primary:hover{background:#173b2a}.quiet:hover,.subtle:hover{background:#e7e2d6}.layout{max-width:1440px;margin:auto;padding:38px 38px 70px;display:grid;grid-template-columns:minmax(320px,430px) minmax(0,1fr);gap:48px;align-items:start}.intro{margin-bottom:28px}.eyebrow{font-size:10px;font-weight:750;letter-spacing:.17em;text-transform:uppercase;color:#6d745f}.intro h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,67px);line-height:.99;letter-spacing:-.065em;margin:12px 0 16px}.intro h1 em{color:#527052;font-weight:400}.intro p{color:#666d60;max-width:38ch;margin:0}.section{border-top:1px solid #d8d4c9;padding:19px 0 22px}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:8px}.section h2{font-size:15px;margin:0;font-weight:750;letter-spacing:-.025em}.num{font:italic 14px Georgia,serif;color:#8b8e7e;margin-right:8px}.small{font-size:12px;color:#6c7064}.fields{display:grid;gap:12px}.two{grid-template-columns:1fr 1fr}.field{display:grid;gap:5px;min-width:0}.field label,.field>span{font-size:12px;font-weight:650}.field input,.field textarea,.field select{width:100%;min-width:0;border:1px solid #d1cfc2;background:#fffcf5;border-radius:6px;padding:10px;color:#252b23}.field textarea{resize:vertical;min-height:98px}.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.theme-card{padding:0;border:1px solid #c8c6b9;background:#fffcf5;border-radius:7px;overflow:hidden;text-align:left;position:relative}.theme-card[aria-pressed=true]{outline:2px solid #294c38;outline-offset:2px}.theme-art{height:76px;display:grid;place-items:center;position:relative;overflow:hidden;font-family:Georgia,serif;font-size:33px;line-height:1}.theme-art::after{content:'';position:absolute;inset:8px;border:1px solid currentColor;opacity:.3;pointer-events:none}.theme-label{display:block;padding:7px 8px;font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.theme-card[aria-pressed=true]::after{content:'✓';position:absolute;right:5px;top:5px;background:#fff;color:#294c38;border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:12px}.art-royal{background:#173c31;color:#e7c77c}.art-love{background:#802e3e;color:#ffe4c8;font-style:italic}.art-space{background:#171c39;color:#d4d7ff;background-image:radial-gradient(circle at 20% 25%,#fff 1px,transparent 2px),radial-gradient(circle at 75% 70%,#fff 1px,transparent 2px)}.art-cute{background:#f9d5b7;color:#813e56;font-family:system-ui;font-weight:900}.art-neon{background:#161619;color:#d9ff45;font:900 27px monospace;transform:none}.art-nostalgia{background:#e0c9a6;color:#574132;font-style:italic}.scenes{display:grid;gap:6px}.scene-row{display:flex;align-items:center;gap:8px;background:#fffcf5;border:1px solid #d7d4c8;padding:7px 8px;border-radius:6px}.scene-row label{display:flex;align-items:center;gap:8px;flex:1;font-size:13px}.scene-row input{accent-color:#294c38;width:16px;height:16px}.iconbtn{border:1px solid #d9d5c8;background:transparent;border-radius:4px;padding:3px 8px;line-height:1.5}.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.photo-item{display:grid;gap:5px;position:relative}.photo-item img{width:100%;height:90px;object-fit:cover;border-radius:5px}.photo-item input{min-width:0;width:100%;background:#fffcf5;border:1px solid #d1cfc2;padding:5px;font-size:12px;border-radius:4px}.photo-item button{position:absolute;top:4px;right:4px;border:0;background:#fff;border-radius:50%;width:26px;height:26px}.filepick{position:relative;display:block;border:1px dashed #a3a899;border-radius:6px;padding:15px;text-align:center;font-size:13px;background:#efeee3;cursor:pointer}.filepick input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.actions{display:flex;gap:8px;flex-wrap:wrap}.preview-area{position:sticky;top:20px;min-width:0}.preview-head{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;gap:10px}.live{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:650}.live:before{content:'';height:8px;width:8px;background:#6a9460;border-radius:50%}.preview-controls{display:flex;gap:6px;align-items:center}.preview-controls button{font-size:12px;padding:7px 10px}.preview-shell{background:#e6e1d5;padding:12px;border:1px solid #d1ccbe;border-radius:13px;min-width:0;display:grid;justify-items:center}.preview-window{width:100%;min-width:0;overflow:hidden;border-radius:8px;box-shadow:0 10px 30px #24291c19}.preview-window.phone{max-width:370px}.preview-footer{display:flex;justify-content:space-between;gap:12px;margin:12px 1px 0;font-size:11px;color:#687064}.publish-strip{margin-top:22px;border:1px solid #d4d0c4;border-radius:8px;padding:18px;display:flex;gap:14px;justify-content:space-between;align-items:center;background:#fdfaf1}.publish-strip strong{display:block}.publish-strip p{margin:4px 0 0;font-size:12px;color:#6c7064}.publish-strip .primary{white-space:nowrap}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:100;background:#263d2d;color:#fff;padding:12px 20px;border-radius:6px;max-width:92vw;box-shadow:0 5px 25px #0003}.toast[hidden]{display:none}dialog{border:1px solid #c7c9bb;border-radius:12px;padding:24px;width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;background:#fffcf5;color:#252b23;box-shadow:0 20px 90px #0004}dialog::backdrop{background:#202a22a0}dialog h2{font:32px Georgia,serif;margin:0 0 12px;letter-spacing:-.04em}dialog p{font-size:13px;color:#62695d}dialog .field{margin:12px 0}dialog .actions{margin:12px 0}.dialog-head{display:flex;align-items:start;justify-content:space-between;gap:10px}.qr-wrap{text-align:center}.qr-wrap canvas{max-width:100%;height:auto;image-rendering:pixelated}.footer{max-width:1440px;margin:auto;border-top:1px solid #dcd8cd;padding:18px 38px;color:#697061;font-size:11px;display:flex;justify-content:space-between;gap:10px}.hidden{display:none!important}.warning{color:#884728;font-size:12px}.top button{font-size:12px}.muted-link{font-size:12px;text-decoration:underline;background:none;border:0;padding:0}.mobile-edit{display:none}.preview-select{font-size:12px;border:1px solid #c9c9ba;border-radius:5px;background:#fffcf5;padding:6px;max-width:135px}@media(max-width:900px){.layout{gap:24px;padding:24px 22px 45px;grid-template-columns:minmax(280px,360px) minmax(0,1fr)}.top,.footer{padding:17px 22px}.publish-strip{flex-wrap:wrap}.preview-controls{flex-wrap:wrap;justify-content:end}}@media(max-width:700px){.layout{display:flex;flex-direction:column;gap:22px;padding:20px 16px 35px}.mobile-edit{display:inline-flex;align-items:center}.preview-head .live{white-space:nowrap;font-size:11px}.preview-area .wv{min-height:450px}.preview-controls{gap:4px}.preview-controls .quiet{font-size:11px}.preview-select{max-width:118px}.editor,.preview-area{width:100%}.preview-area{position:static;order:-1}.intro{margin-bottom:18px}.preview-area .preview-shell{padding:7px}.top,.footer{padding:14px 16px}.topnote{display:none}.intro h1{font-size:49px}.preview-footer{font-size:10px}.publish-strip{padding:12px;margin-top:12px}.preview-head{margin-bottom:7px}.theme-art{height:88px}.preview-controls button{padding:6px 8px}.footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+[hidden]{display:none!important}.mobile-tabs{display:none}.overlay-bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f5f1e8;color:#294c38;padding:10px 16px;font-size:11px;font-weight:750;letter-spacing:.06em}#fullOverlay{position:fixed;inset:0;overflow:auto;z-index:80;background:#173c31}#fullOverlay .wv-recipient{min-height:calc(100dvh - 59px)}.share-option{border:1px solid #d1cfc2;padding:14px;border-radius:8px;margin:12px 0}.share-option h3{margin:0 0 5px;font-size:15px}.share-option p{margin:5px 0 10px}.scene-row button{min-width:32px;min-height:32px}.field textarea{font-size:16px}.field input,.field select{font-size:16px}.studio-tip{font-size:12px;background:#e8eadd;padding:10px 12px;border-left:3px solid #527052;margin:12px 0}.primary:disabled{opacity:.55}.share-option .primary,.share-option .quiet{width:100%}.mobile-tabs button[aria-pressed=true]{background:#294c38;color:white}.mobile-tabs button{border:1px solid #c9c9ba;border-radius:5px;padding:9px 7px;background:#fffcf5;font-size:12px;font-weight:700;flex:1}.mobile-tabs button:last-child{color:#294c38}@media(max-width:700px){.mobile-tabs{display:flex;position:sticky;top:0;z-index:20;background:#f5f1e8;padding:8px 16px;gap:5px;border-bottom:1px solid #dcd8cd}.layout[data-view=edit] .preview-area,.layout[data-view=preview] .editor{display:none}.layout[data-view=preview] .preview-area{order:0}.layout[data-view=edit] .editor{order:0}.top{gap:8px}.top .actions{flex-wrap:nowrap;gap:4px}.top .quiet{padding:7px 8px}.brand{font-size:19px;gap:5px}.theme-label{white-space:normal}.mobile-edit{display:none}.preview-area .wv{min-height:420px}}@media(max-width:360px){.top{padding:10px}.top .brand-mark{width:25px;height:25px}.top .quiet{font-size:10px}.mobile-tabs{padding:7px 10px}.mobile-tabs button{font-size:11px}.layout{padding:16px 12px}.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+<style id="experience-css">
+.wv,.wv *{box-sizing:border-box}.wv [hidden]{display:none!important}.wv{--bg:#173c31;--fg:#fff1d0;--accent:#e7c77c;--soft:#d3d7b7;--paper:#224b3b;--serif:Georgia,'Times New Roman',serif;position:relative;isolation:isolate;overflow:hidden;background:var(--bg);color:var(--fg);min-height:530px;display:flex;flex-direction:column;font:14px/1.5 system-ui,sans-serif;text-align:center;container-type:inline-size}.wv[data-theme=love]{--bg:#802e3e;--fg:#fff0dc;--accent:#ffc2ad;--soft:#f8c6c0;--paper:#a23d4c}.wv[data-theme=space]{--bg:#15182e;--fg:#f0f1ff;--accent:#aebdff;--soft:#c4c7e9;--paper:#27294c}.wv[data-theme=cute]{--bg:#f9d5b7;--fg:#573144;--accent:#9a3859;--soft:#784456;--paper:#fff0d9;--serif:system-ui,sans-serif}.wv[data-theme=neon]{--bg:#17191a;--fg:#f5ffd5;--accent:#d9ff45;--soft:#bfcfa5;--paper:#272b20;--serif:monospace}.wv[data-theme=nostalgia]{--bg:#e6cfaa;--fg:#493829;--accent:#83442b;--soft:#72513b;--paper:#f5e7cc}.wv button{font:inherit;cursor:pointer}.wv button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wv button:disabled{opacity:.5;cursor:not-allowed}.wv .wv-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1}.wv[data-theme=royal] .wv-bg{background:radial-gradient(ellipse at 50% 42%,#37634b80,transparent 68%)}.wv[data-theme=royal] .wv-bg:before,.wv[data-theme=royal] .wv-bg:after{content:'';position:absolute;inset:12px;border:1px solid #e7c77c50;border-radius:48% 48% 8px 8px}.wv[data-theme=royal] .wv-bg:after{inset:21px;border-color:#e7c77c20}.wv[data-theme=love] .wv-bg{background:repeating-linear-gradient(110deg,transparent 0 54px,#ffd4c410 55px 56px),radial-gradient(ellipse at 50% 95%,#c15a6570,transparent 68%)}.wv[data-theme=space] .wv-bg{background:radial-gradient(ellipse at 25% 30%,#6875b74a,transparent 55%),radial-gradient(ellipse at 80% 80%,#873fb748,transparent 45%)}.wv[data-theme=space] .wv-bg i{position:absolute;border-radius:50%;background:#e6e8ff;box-shadow:0 0 6px #c0d0ff}.wv[data-theme=cute] .wv-bg{background:radial-gradient(circle,#fff5df 2px,transparent 3px) 0 0/26px 26px}.wv[data-theme=cute] .wv-bg:before,.wv[data-theme=cute] .wv-bg:after{content:'';position:absolute;width:180px;height:180px;background:#f7b6bb;border-radius:44% 56% 55% 45%;left:-70px;bottom:-65px;transform:rotate(20deg)}.wv[data-theme=cute] .wv-bg:after{left:auto;right:-60px;top:-65px;background:#f6e7a9}.wv[data-theme=neon] .wv-bg{background:linear-gradient(#c7fa3111 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#c7fa3111 1px,transparent 1px) 0 0/32px 32px}.wv[data-theme=neon] .wv-bg:before{content:'///';position:absolute;font:bold 100px monospace;color:#d9ff4514;bottom:-15px;right:0}.wv[data-theme=nostalgia] .wv-bg{background:repeating-linear-gradient(0deg,transparent 0 24px,#694a2910 25px 26px),radial-gradient(ellipse,#fff7dd85,transparent 75%)}.wv[data-theme=nostalgia] .wv-bg:before{content:'';position:absolute;inset:14px;border:2px dashed #73513760}.wv-top{display:flex;justify-content:space-between;align-items:center;padding:23px 28px 5px;gap:12px;z-index:2}.wv-brand{font-size:10px;font-weight:750;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}.wv-tools{display:flex;gap:6px}.wv-icon{border:1px solid color-mix(in srgb,var(--fg) 30%,transparent);background:transparent;color:var(--fg);border-radius:50%;width:36px;height:36px;display:grid;place-items:center;font-size:16px!important}.wv-stage{flex:1;display:grid;place-items:center;padding:23px 24px 17px;position:relative;min-width:0}.wv-scene{width:100%;max-width:590px;display:flex;flex-direction:column;align-items:center;gap:12px;animation:wv-enter .55s cubic-bezier(.2,.75,.25,1) both}.wv-kicker{font-size:10px;font-weight:750;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}.wv h1,.wv h2{font-family:var(--serif);font-size:clamp(31px,7.2cqw,76px);line-height:1.02;letter-spacing:-.045em;font-weight:400;margin:0;overflow-wrap:anywhere;max-width:100%;color:var(--fg)}.wv[data-theme=cute] h1,.wv[data-theme=cute] h2{font-weight:850;letter-spacing:-.07em}.wv[data-theme=neon] h1,.wv[data-theme=neon] h2{text-transform:uppercase;font-weight:900;letter-spacing:-.07em}.wv[data-theme=love] h1,.wv[data-theme=love] h2{font-style:italic}.wv-sub{color:var(--soft);font-size:13px;max-width:38ch;margin:0;overflow-wrap:anywhere;white-space:pre-wrap}.wv-btn{border:1px solid var(--accent);background:var(--accent);color:var(--bg);padding:11px 24px;border-radius:99px;font-weight:750!important;font-size:13px!important;min-height:42px}.wv[data-theme=cute] .wv-btn{color:#fff0d9;box-shadow:3px 4px 0 #573144}.wv[data-theme=nostalgia] .wv-btn{color:#fff4df;border-radius:4px}.wv[data-theme=neon] .wv-btn{border-radius:0;box-shadow:4px 4px 0 #f5ffd53a;text-transform:uppercase}.wv-secondary{border:1px solid color-mix(in srgb,var(--fg) 40%,transparent);background:transparent;color:var(--fg);padding:9px 15px;border-radius:30px;font-size:12px!important}.wv-bottom{display:flex;align-items:center;justify-content:space-between;padding:8px 28px 22px;gap:12px}.wv-dots{display:flex;align-items:center;gap:5px}.wv-dot{width:7px;height:7px;border-radius:9px;background:var(--fg);opacity:.23}.wv-dot.on{width:22px;background:var(--accent);opacity:1}.wv-count{font-size:10px;letter-spacing:.1em;color:var(--soft)}.wv-gift{display:block;width:170px;height:162px;background:none;border:0;position:relative;color:var(--accent);margin:0;filter:drop-shadow(0 12px 15px #0003)}.wv-gift svg{width:100%;height:100%;overflow:visible}.wv-gift .lid{transform-origin:50% 35%;transition:transform .65s cubic-bezier(.2,.9,.2,1)}.wv-gift:hover .lid{transform:translateY(-6px) rotate(-3deg)}.wv-gift.open .lid{transform:translate(-18px,-45px) rotate(-24deg)}.wv-gift.open{animation:wv-pop .65s both}.wv-cake{width:min(240px,92%);position:relative;padding-top:57px;margin:4px 0 8px}.wv-cake .layer{height:46px;border-radius:50% 50% 14% 14%/25% 25% 18% 18%;background:var(--cake,#e9ab92);position:relative;box-shadow:inset 0 -11px #00000015,0 5px 0 #0001}.wv-cake .layer.top{width:77%;margin:auto;height:46px;z-index:1}.wv-cake .layer:after{content:'';position:absolute;top:0;left:0;right:0;height:18px;background:#fff2d9;border-radius:50% 50% 35% 35%;box-shadow:0 5px 0 #fff2d980}.wv-cake .plate{height:12px;border-radius:50%;background:var(--accent);opacity:.65}.wv-candles{position:absolute;top:0;left:10%;right:10%;height:70px;display:flex;justify-content:center;align-items:end;gap:3px;z-index:3}.wv-candle{width:clamp(11px,4cqw,25px);height:60px;display:flex;align-items:center;flex-direction:column;justify-content:end;background:none;border:0;padding:0}.wv-candle .wax{width:7px;height:28px;background:repeating-linear-gradient(135deg,#fff3d7 0 5px,#d46e65 5px 8px);border-radius:2px}.wv-candle .flame{width:12px;height:19px;background:#ffbf43;border-radius:70% 30% 60% 40%;transform:rotate(15deg);box-shadow:0 0 13px #ffb52d;animation:wv-flicker .65s infinite alternate;transition:opacity .15s}.wv-candle.out .flame{opacity:0;animation:none}.wv-mic{font-size:11px;color:var(--soft);min-height:16px;margin:0}.wv-memory{background:var(--paper);padding:9px 9px 8px;box-shadow:0 10px 24px #0002;width:min(270px,100%);transform:rotate(-1.7deg)}.wv-memory img{width:100%;height:175px;object-fit:contain;background:#0002;display:block}.wv-memory p{font-family:var(--serif);font-size:15px;margin:8px 4px 1px;overflow-wrap:anywhere}.wv-gallery-nav{display:flex;gap:9px;align-items:center}.wv-envelope{background:var(--paper);border:1px solid var(--accent);width:min(235px,90%);height:135px;position:relative;color:var(--fg);box-shadow:0 10px 25px #0002;border-radius:3px;overflow:hidden}.wv-envelope:before{content:'';position:absolute;inset:0;background:linear-gradient(32deg,transparent 49%,var(--accent) 50%,transparent 51%),linear-gradient(-32deg,transparent 49%,var(--accent) 50%,transparent 51%);opacity:.45}.wv-envelope:after{content:'';position:absolute;left:0;top:0;width:100%;height:68%;clip-path:polygon(0 0,100% 0,50% 100%);background:var(--accent);opacity:.23}.wv-seal{position:absolute;z-index:1;left:50%;top:57%;transform:translate(-50%,-50%);background:var(--accent);color:var(--bg);width:43px;height:43px;border-radius:50%;display:grid;place-items:center;font-size:22px}.wv-paper{background:var(--paper);color:var(--fg);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);padding:20px 23px;max-width:440px;width:100%;box-shadow:0 8px 20px #0002;text-align:left;transform:rotate(-.5deg);animation:wv-enter .45s both}.wv-paper p{font-family:var(--serif);font-size:clamp(15px,3.3cqw,21px);line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}.wv-paper .signature{font-size:14px;color:var(--soft);font-style:italic}.wv-secret{border:1px dashed var(--accent);background:var(--paper);padding:18px;max-width:420px;width:100%;overflow-wrap:anywhere;white-space:pre-wrap}.wv-timer{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}.wv-timer span{border:1px solid color-mix(in srgb,var(--accent) 60%,transparent);padding:10px;min-width:53px;display:grid;border-radius:4px;color:var(--soft);font-size:9px;text-transform:uppercase}.wv-timer b{font:28px var(--serif);color:var(--fg)}.wv-confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}.wv-balloons{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1}.wv-balloon{position:absolute;bottom:-100px;width:44px;height:59px;border-radius:50% 50% 45% 45%;background:var(--accent);opacity:.52;animation:wv-float 7s ease-out forwards}.wv-balloon:after{content:"";position:absolute;top:100%;left:50%;height:42px;border-left:1px solid var(--fg);opacity:.5}@keyframes wv-float{from{transform:translateY(0) rotate(-8deg)}to{transform:translateY(-650px) rotate(13deg)}}.wv-bigstar{font-size:85px;line-height:1;color:var(--accent);animation:wv-pop .7s both}.wv[data-theme=neon] .wv-bigstar{font-family:monospace}.wv-recipient{min-height:100vh;min-height:100dvh}.wv-recipient .wv-stage{padding:30px 24px}.wv-recipient .wv-gift{width:210px;height:200px}.wv-recipient .wv-memory img{height:clamp(160px,40vh,360px)}.wv-recipient .wv-memory{width:min(420px,100%)}.wv-recipient .wv-paper{max-width:560px}.wv-recipient .wv-top,.wv-recipient .wv-bottom{padding-left:clamp(20px,5vw,70px);padding-right:clamp(20px,5vw,70px)}.wv-recipient .wv-stage .wv-scene{max-width:670px}.wv-recipient h1,.wv-recipient h2{font-size:clamp(36px,8vw,92px)}.wv-recipient .wv-cake{width:min(280px,90%)}@keyframes wv-enter{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}@keyframes wv-flicker{from{transform:rotate(8deg) scale(.92)}to{transform:rotate(22deg) scale(1.06)}}@keyframes wv-pop{0%{transform:scale(.93);opacity:.65}60%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}@container(max-width:420px){.wv-top{padding:17px 16px 4px}.wv-bottom{padding:6px 16px 16px}.wv-stage{padding:19px 16px 15px}.wv-gift{width:145px;height:142px}.wv{min-height:490px}.wv-memory img{height:145px}}@media(prefers-reduced-motion:reduce){.wv *{animation:none!important;transition:none!important}}
+ .wv .wv-scene{overflow-wrap:anywhere}.wv:not(.wv-recipient) .wv-scene{animation:none}.wv .wv-nav{display:flex;align-items:center;gap:7px}.wv .wv-nav button{min-width:36px;min-height:36px}.wv .wv-dots{flex-wrap:wrap}.wv .wv-stage:focus{outline:none}.wv .wv-candle{min-width:14px;touch-action:manipulation}.wv .wv-candles{left:3%;right:3%;gap:2px}.wv[data-theme=neon] .wv-btn{border-radius:2px;box-shadow:4px 4px 0 #839c2c;text-transform:uppercase}.wv[data-theme=nostalgia] .wv-btn{border-radius:2px;box-shadow:2px 3px 0 #83442b44}.wv[data-theme=love] .wv-paper{border-radius:0 0 18px 0}.wv[data-theme=cute] .wv-btn{border-radius:30px}.wv[data-theme=space] .wv-btn{border-radius:5px;letter-spacing:.08em}.wv[data-theme=royal] .wv-btn{border-radius:2px;letter-spacing:.05em}.wv .wv-count{white-space:nowrap}.wv .wv-top{gap:8px}.wv .wv-brand{overflow-wrap:anywhere}.wv .wv-secret{white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:360px){.wv .wv-stage{padding:15px 12px}.wv .wv-bottom{padding:8px 12px 14px}.wv .wv-nav{gap:4px}}
+</style></head><body>
+<div id="studio"><header class="top"><div class="brand"><span class="brand-mark">✦</span> WishVerse<span class="topnote"> / Birthday atelier</span></div><div class="actions"><button class="quiet" id="about">About</button><button class="quiet" id="reset">New creation</button></div></header>
+<nav class="mobile-tabs" aria-label="Studio view"><button id="editTab" type="button" aria-pressed="true">01 · Personalize</button><button id="previewTab" type="button" aria-pressed="false">02 · Preview</button><button id="shareTab" type="button">03 · Share ↗</button></nav><main class="layout" id="layout" data-view="edit"><section class="editor" id="editor"><div class="intro"><div class="eyebrow">Made for someone special · 001</div><h1>A wish worth <em>opening.</em></h1><p>Make a little world for their big day. Personal, interactive, and entirely yours.</p></div>
+<section class="section"><div class="section-head"><h2><span class="num">01.</span> The occasion</h2><span class="small">The little details</span></div><div class="fields two"><div class="field"><label for="name">Birthday person's name</label><input id="name" maxlength="60" placeholder="e.g. Maya"></div><div class="field"><label for="sender">From</label><input id="sender" maxlength="60" placeholder="Your name"></div><div class="field"><label for="age">Age (optional)</label><input id="age" type="number" min="1" max="120" placeholder="21"></div><div class="field"><label for="relationship">Relationship</label><select id="relationship"><option value="friend">Friend</option><option value="best">Best friend</option><option value="partner">Partner</option><option value="sibling">Sibling</option><option value="parent">Parent</option><option value="other">Someone special</option></select></div><div class="field" style="grid-column:1/-1"><label for="date">Birthday date (optional countdown)</label><input type="date" id="date"></div></div></section>
+<section class="section"><div class="section-head"><h2><span class="num">02.</span> Art direction</h2><span class="small">Six worlds, one wish</span></div><div id="themes" class="themes"></div></section>
+<section class="section"><div class="section-head"><h2><span class="num">03.</span> Write from the heart</h2><button class="muted-link" id="template">Use a message idea</button></div><div class="fields"><div class="field"><label for="message">Birthday letter</label><textarea id="message" maxlength="1200"></textarea><span class="small" id="messageCount"></span></div><div class="field"><label for="secret">Hidden message (optional)</label><textarea id="secret" maxlength="400" placeholder="Something only they should discover…"></textarea></div></div></section>
+<section class="section"><div class="section-head"><h2><span class="num">04.</span> Make it a story</h2><span class="small">Toggle & reorder</span></div><div id="scenes" class="scenes"></div><p class="small">Memories turn on when you add your first photo. Secret and countdown scenes need content before they appear.</p><div class="fields two" style="margin-top:12px"><div class="field"><label for="cake">Cake flavor / style</label><select id="cake"><option value="berry">Strawberry</option><option value="chocolate">Chocolate</option><option value="vanilla">Vanilla</option><option value="matcha">Matcha</option></select></div><div class="field"><label for="candles">Candles (1–12)</label><input id="candles" type="number" min="1" max="12"></div></div></section>
+<section class="section"><div class="section-head"><h2><span class="num">05.</span> Memories & sound</h2><span class="small">Stored on this device</span></div><label class="filepick">＋ Add photographs (up to 8)<input id="photos" type="file" accept="image/*" multiple></label><div id="photoGrid" class="photo-grid"></div><div class="fields" style="margin-top:12px"><div class="field"><label for="music">Soundtrack</label><select id="music"><option value="none">Silent</option><option value="original">WishVerse original chimes</option><option value="custom">My audio file</option></select></div><label class="filepick hidden" id="audioPick">＋ Choose audio (max 8 MB)<input id="audio" type="file" accept="audio/*"></label><span id="audioName" class="small"></span></div><p class="small">Photos and custom audio travel with the downloadable HTML, not a normal share link. Sound only starts after a tap.</p></section>
+<div class="actions"><button class="primary" id="publish2">Create & share ↗</button><button class="quiet" id="saveProject">Save editable project</button><button class="quiet" id="importBtn">Import project</button><input id="importProject" type="file" accept=".json,application/json" hidden></div><p id="saveStatus" class="small" role="status">Preparing local draft…</p></section>
+<aside class="preview-area"><div class="preview-head"><div class="live">Live preview</div><div class="preview-controls"><select id="jump" class="preview-select" aria-label="Preview scene"></select><button class="quiet" id="device" aria-pressed="false">Phone</button><button class="quiet" id="restart">↻ Replay</button></div></div><div class="preview-shell"><div class="preview-window" id="preview"></div></div><div class="preview-footer"><a class="muted-link mobile-edit" href="#editor" id="editJump" style="color:inherit">Personalize ↓</a><span>Interactive preview</span><button class="muted-link" id="fullPreview">Open full preview ↗</button></div><div class="publish-strip"><div><strong>Ready to make their day?</strong><p>One experience. A thousand little feelings.</p></div><button class="primary" id="publish">Create & share ↗</button></div></aside></main><footer class="footer"><span>WISHVERSE / PROJECT 30 · 02</span><span>No accounts. No ads. Your memories stay yours.</span></footer></div>
+<div id="recipient" hidden></div><div id="fullOverlay" hidden><div class="overlay-bar"><span>RECIPIENT PREVIEW · Not shared yet</span><button class="quiet" id="closeFull">← Back to editor</button></div><div id="fullHost"></div></div><noscript><p style="padding:20px">WishVerse needs JavaScript. Open this file in a browser with JavaScript enabled.</p></noscript><div class="toast" id="toast" role="status" hidden></div>
+<dialog id="shareDialog"><div class="dialog-head"><h2>Send a little joy.</h2><button class="quiet close" aria-label="Close">×</button></div><p>Choose how to send your birthday surprise. No account or upload is needed.</p><div class="share-option"><h3>Full experience · works offline</h3><p>Includes your photos, music and all scenes. Send the downloaded file and tell the recipient to open it in a browser.</p><button class="primary" id="downloadHTML">Download birthday HTML ↓</button></div><div class="share-option"><h3>Quick link · text & settings</h3><p>Requires a published copy of WishVerse. Uploaded photos and custom audio are not included.</p><div class="field"><label for="shareBase">Published WishVerse address</label><input id="shareBase" type="url" placeholder="https://yourname.github.io/wishverse/"></div><p class="small">Use the actual hosted index URL. A link is not a private vault; anyone with it can open it. Local files cannot create public links.</p><div class="actions"><button class="quiet" id="makeLink">Generate share link ↗</button></div></div><div id="linkResult" hidden><div class="field"><label for="shareURL">Share link (no uploaded media)</label><textarea id="shareURL" readonly rows="3"></textarea></div><div class="actions"><button class="quiet" id="copyLink">Copy link</button><button class="quiet" id="nativeShare">Share</button><button class="quiet" id="makeQR">QR code</button></div><div class="qr-wrap" id="qrWrap" hidden><canvas id="qrCanvas"></canvas><div><button class="quiet" id="saveQR">Download QR</button></div></div></div><p id="shareNote" class="warning" role="status"></p></dialog>
+<dialog id="aboutDialog"><div class="dialog-head"><h2>About WishVerse</h2><button class="quiet close" aria-label="Close">×</button></div><p>WishVerse v1.1 is a small birthday atelier for PROJECT 30. Choose a visual world, arrange scenes, add a letter and memories, then share a self-contained experience.</p><p>All rendering and media processing happen in your browser. Drafts are saved to IndexedDB when available. Link sharing encodes text and settings in the URL fragment; full HTML exports embed media. No server, account, analytics or paid API.</p><p>Microphone detection is optional and measures loudness locally; tap candles instead if access is unavailable. The countdown is decorative, not a security lock. Original illustrations and synthesized chimes are generated in code.</p><button class="quiet close">Back to studio</button></dialog>
+<script id="experience-code">
+function mountExperience(host, d, options={}) {
+  const doc=host.ownerDocument, win=doc.defaultView, reduce=win.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const make=(tag,cls,txt)=>{const e=doc.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+  const add=(parent,...els)=>{parent.append(...els);return parent};
+  const button=(txt,fn,cls='wv-btn')=>{const b=make('button',cls,txt);b.type='button';b.addEventListener('click',fn);return b};
+  const themes={royal:['THE BIRTHDAY EDITION','A little ceremony, just for you.','✦'],love:['SEALED WITH LOVE','A small piece of my heart.','♥'],space:['TRANSMISSION / 01','The universe is celebrating you.','✧'],cute:['THE HAPPY CLUB','A tiny party with big feelings!','✿'],neon:['PLAYER // BIRTHDAY','A new level has been unlocked.','✳'],nostalgia:['THE MEMORY ALBUM','A moment to keep forever.','❋']};
+  const theme=themes[d.theme]||themes.royal; const name=d.name.trim()||'You'; const sender=d.sender.trim()||'Someone who cares';
+  const scenes=d.scenes.filter(s=>s.on && (s.id!=='secret'||d.secret.trim()) && (s.id!=='countdown'||d.date)); if(!scenes.length)scenes.push({id:'final',on:true});
+  let index=Math.max(0,Math.min(scenes.length-1,options.start||0)), disposed=false, token=0, tick, micStream, micCtx, micFrame, audioCtx, musicTimer, audioEl, playing=false, musicBusy=false, musicGeneration=0, animationFrame, pending=[];
+  const root=make('section','wv'+(options.recipient?' wv-recipient':''));root.dataset.theme=d.theme;root.setAttribute('aria-label','Interactive birthday experience');
+  const bg=make('div','wv-bg');bg.setAttribute('aria-hidden','true'); if(d.theme==='space')for(let i=0;i<52;i++){const star=make('i');star.style.cssText=`left:${(i*83.19)%100}%;top:${(i*47.37)%100}%;width:${i%3+1}px;height:${i%3+1}px;opacity:${.35+(i%5)*.13}`;bg.append(star)}
+  const top=make('div','wv-top'), tools=make('div','wv-tools'), stage=make('div','wv-stage'), bottom=make('div','wv-bottom'), dots=make('div','wv-dots'), count=make('span','wv-count');
+  const musicBtn=button('♪',()=>toggleMusic(),'wv-icon');musicBtn.setAttribute('aria-label','Play soundtrack');musicBtn.setAttribute('aria-pressed','false');if(d.music==='none'||(d.music==='custom'&&!d.audio))musicBtn.hidden=true;
+  const replay=button('↻',()=>go(0),'wv-icon');replay.setAttribute('aria-label','Replay experience');add(tools,musicBtn,replay);add(top,make('span','wv-brand',theme[0]),tools);const back=button("←",()=>go(index-1),"wv-icon");back.setAttribute("aria-label","Previous scene");const forward=button("→",()=>go(index+1),"wv-icon");forward.setAttribute("aria-label","Next scene");add(bottom,dots,add(make("div","wv-nav"),back,count,forward));add(root,bg,top,stage,bottom);host.replaceChildren(root);
+  function later(fn,ms){const id=win.setTimeout(()=>{pending=pending.filter(x=>x!==id);if(!disposed)fn()},ms);pending.push(id);return id}
+  function stopMic(){if(micFrame)win.cancelAnimationFrame(micFrame);micFrame=0;if(micStream){micStream.getTracks().forEach(t=>t.stop());micStream=null}if(micCtx){micCtx.close().catch(()=>{});micCtx=null}}
+  function stopMusic(){musicGeneration++;musicBusy=false;musicBtn.disabled=false;playing=false;if(musicTimer)win.clearInterval(musicTimer);musicTimer=0;if(audioEl){audioEl.pause();audioEl=null}if(audioCtx){audioCtx.close().catch(()=>{});audioCtx=null}musicBtn.textContent='♪';musicBtn.setAttribute('aria-label','Play soundtrack');musicBtn.setAttribute('aria-pressed','false')}
+  async function toggleMusic(){if(playing){stopMusic();return}if(musicBusy)return;musicBusy=true;musicBtn.disabled=true;const generation=++musicGeneration;try{if(d.music==='custom'){audioEl=new win.Audio(d.audio);audioEl.loop=true;audioEl.volume=.65;await audioEl.play();if(disposed||generation!==musicGeneration)return;}else{const AC=win.AudioContext||win.webkitAudioContext;if(!AC)throw Error('Unsupported');audioCtx=new AC();await audioCtx.resume();if(disposed||generation!==musicGeneration)return;const melody=[60,64,67,72,69,67,64,62,65,69,72,74,72,69,67,64];let step=0;const note=()=>{if(!audioCtx)return;const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=440*2**((melody[step++%melody.length]-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.08,t+.035);g.gain.exponentialRampToValueAtTime(.001,t+.75);o.connect(g).connect(audioCtx.destination);o.start(t);o.stop(t+.8)};note();musicTimer=win.setInterval(note,470)}playing=true;musicBtn.textContent='Ⅱ';musicBtn.setAttribute('aria-label','Pause soundtrack');musicBtn.setAttribute('aria-pressed','true')}catch(e){stopMusic();options.notify?.('Sound could not start. Try again.')}finally{if(generation===musicGeneration){musicBusy=false;musicBtn.disabled=false}}}
+  function confetti(fireworks=false){if(reduce)return;const old=root.querySelector('.wv-confetti');if(old)old.remove();if(animationFrame)win.cancelAnimationFrame(animationFrame);const c=make('canvas','wv-confetti');c.setAttribute('aria-hidden','true');root.append(c);const w=root.clientWidth,h=root.clientHeight,ratio=Math.min(win.devicePixelRatio||1,2);c.width=w*ratio;c.height=h*ratio;const ctx=c.getContext('2d');if(!ctx){c.remove();return}ctx.scale(ratio,ratio);const colors=['#f8d46b','#ffb6bb','#b5d8ab','#c0b8ff','#fff1d0','#ea776a'];const particles=Array.from({length:90},()=>({x:w/2,y:h*.47,vx:(Math.random()-.5)*12,vy:-4-Math.random()*8,r:Math.random()*6+2,a:Math.random()*6,spin:(Math.random()-.5)*.25,col:colors[Math.floor(Math.random()*colors.length)]}));let start=0,last=0;function frame(t){if(disposed)return;if(!start)start=t;const dt=Math.min((t-(last||t))/16.7,2);last=t;ctx.clearRect(0,0,w,h);for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=.16*dt;p.a+=p.spin*dt;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.globalAlpha=Math.max(0,1-(t-start)/2400);ctx.fillStyle=p.col;ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*.65);ctx.restore()}if(fireworks){const elapsed=t-start;for(let j=0;j<3;j++){const a=elapsed-j*350;if(a<0||a>1250)continue;const rad=15+a*.085;ctx.globalAlpha=Math.max(0,1-a/1250);ctx.fillStyle=colors[(j+1)%colors.length];for(let k=0;k<22;k++){const angle=k*Math.PI*2/22;ctx.beginPath();ctx.arc(w*(.22+j*.28)+Math.cos(angle)*rad,h*(.22+(j%2)*.08)+Math.sin(angle)*rad+a*a*.000025,2.1,0,Math.PI*2);ctx.fill()}}ctx.globalAlpha=1}if(t-start<2400)animationFrame=win.requestAnimationFrame(frame);else{c.remove();animationFrame=0}}animationFrame=win.requestAnimationFrame(frame)}
+  const next=()=>go((index+1)%scenes.length);
+  function go(n){if(disposed)return;token++;stopMic();if(animationFrame)win.cancelAnimationFrame(animationFrame);animationFrame=0;root.querySelector(".wv-confetti")?.remove();if(tick)win.clearInterval(tick);tick=0;pending.forEach(id=>win.clearTimeout(id));pending=[];index=Math.max(0,Math.min(scenes.length-1,n));render();options.onScene?.(scenes[index].id);if(options.recipient){stage.focus({preventScroll:true});root.scrollIntoView({block:"start",behavior:"instant"})}}
+  function render(){root.querySelector('.wv-balloons')?.remove();const id=scenes[index].id, box=make('div','wv-scene');stage.replaceChildren(box);back.disabled=index===0;forward.disabled=index===scenes.length-1;stage.tabIndex=-1;stage.style.outline='none';dots.replaceChildren();scenes.forEach((s,i)=>{const p=make('span','wv-dot'+(i===index?' on':''));dots.append(p)});count.textContent=`${String(index+1).padStart(2,'0')} / ${String(scenes.length).padStart(2,'0')}`;count.setAttribute('aria-label',`Scene ${index+1} of ${scenes.length}`);
+    const head=(k,t,sub)=>{add(box,make('span','wv-kicker',k),make(index===0?'h1':'h2','',t));if(sub)add(box,make('p','wv-sub',sub))};const onward=(txt='Continue →')=>add(box,button(index===scenes.length-1?'Replay ↻':txt,next));
+    if(id==='gift'){head('A little something for',name+'.',theme[1]);let opened=false;const reveal=()=>{if(opened)return;opened=true;gift.classList.add('open');gift.disabled=true;gift.setAttribute('aria-label','Gift opened');confetti();cta.textContent=index===scenes.length-1?'Replay ↻':'Let’s celebrate →';cta.onclick=next;box.querySelector('.wv-sub').textContent=`Happy birthday, ${name}! This is just the beginning.`};const gift=button('',reveal,'wv-gift');gift.setAttribute('aria-label','Unwrap gift');gift.innerHTML='<svg viewBox="0 0 180 170" aria-hidden="true"><ellipse cx="90" cy="153" rx="63" ry="9" fill="#000" opacity=".16"/><rect x="33" y="64" width="114" height="85" rx="5" fill="currentColor"/><rect x="40" y="72" width="100" height="72" rx="3" fill="var(--paper)"/><path d="M82 66h16v83H82z" fill="currentColor"/><g class="lid"><rect x="27" y="48" width="126" height="25" rx="4" fill="currentColor"/><path d="M90 48C37 51 38 9 65 18 81 23 90 48 90 48M90 48C143 51 142 9 115 18 99 23 90 48 90 48" stroke="currentColor" stroke-width="6" fill="none"/><circle cx="90" cy="48" r="7" fill="var(--paper)" stroke="currentColor" stroke-width="3"/></g><path d="M22 27v14m-7-7h14m125 70v16m-8-8h16" stroke="currentColor" stroke-width="2" opacity=".7"/></svg>';const cta=make('button','wv-btn','Unwrap your surprise');cta.type='button';cta.onclick=reveal;add(box,gift,cta)}
+    else if(id==='cake'){head(d.age?`Chapter ${d.age}`:'One more trip around the sun','Make a wish.', 'Tap each flame or blow gently into your microphone.');const cake=make('div','wv-cake');const flavors={berry:'#e9a09b',chocolate:'#956447',vanilla:'#e5bc75',matcha:'#8db477'};cake.style.setProperty('--cake',flavors[d.cake]||flavors.berry);const candles=make('div','wv-candles'), n=d.candles;let left=n,done=false;const micNote=make('p','wv-mic');const extinguish=b=>{if(b.disabled)return;b.disabled=true;b.classList.add('out');b.setAttribute('aria-label','Candle extinguished');left--;if(!left){done=true;stopMic();mic.disabled=true;mic.textContent='Wish made!';micNote.textContent='May all your wishes come true.';confetti();cont.textContent=index===scenes.length-1?'Replay ↻':'Continue →'}};for(let i=0;i<n;i++){const b=button('',()=>extinguish(b),'wv-candle');b.setAttribute('aria-label',`Blow out candle ${i+1}`);add(b,make('span','flame'),make('span','wax'));candles.append(b)}add(cake,candles,make('div','layer top'),make('div','layer'),make('div','plate'));const mic=button('Enable microphone',async()=>{if(micStream){stopMic();mic.textContent='Enable microphone';micNote.textContent='Microphone off.';return}if(!win.navigator.mediaDevices?.getUserMedia||!(win.AudioContext||win.webkitAudioContext)){micNote.textContent='Microphone unavailable here. Tap candles instead.';return}mic.disabled=true;micNote.textContent='Requesting microphone…';const ownToken=token;try{const stream=await win.navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});if(disposed||ownToken!==token||done){stream.getTracks().forEach(t=>t.stop());return}micStream=stream;const AC=win.AudioContext||win.webkitAudioContext;const ownCtx=new AC();micCtx=ownCtx;await ownCtx.resume();if(disposed||ownToken!==token||micCtx!==ownCtx){if(ownCtx.state!=='closed')ownCtx.close().catch(()=>{});stream.getTracks().forEach(t=>t.stop());return}const an=micCtx.createAnalyser();an.fftSize=1024;micCtx.createMediaStreamSource(stream).connect(an);const buf=new Float32Array(an.fftSize);let baseline=.014,frames=0,started=performance.now(),above=0;mic.textContent='Stop microphone';micNote.textContent='Listen mode: blow gently for about half a second.';const loop=()=>{if(!micCtx||done||disposed)return;an.getFloatTimeDomainData(buf);let sum=0;for(const x of buf)sum+=x*x;const rms=Math.sqrt(sum/buf.length);if(performance.now()-started<450){baseline=Math.max(baseline,rms);above=0}else{above=rms>Math.max(.045,baseline*2.7)?above+1:Math.max(0,above-1);if(above>9){Array.from(candles.children).forEach(extinguish);return}}frames++;micFrame=win.requestAnimationFrame(loop)};loop()}catch(e){if(ownToken===token&&!disposed){stopMic();micNote.textContent='Microphone not available or permission denied. Tap candles.';mic.textContent='Enable microphone'}}finally{if(ownToken===token&&!disposed&&!done)mic.disabled=false}},'wv-secondary');const cont=button(index===scenes.length-1?'Replay ↻':'Skip / continue →',next);add(box,cake,mic,micNote,cont)}
+    else if(id==='memories'){head('The little things','Remember when?');if(!d.photos.length){add(box,make('div','wv-bigstar',theme[2]),make('p','wv-sub','Here’s to all the moments we’ve shared, and the ones still to come.'));onward()}else{let p=0;const card=make('div','wv-memory'),img=make('img'),caption=make('p'),counter=make('span','wv-count');const update=()=>{img.src=d.photos[p].src;img.alt=d.photos[p].caption||`Memory ${p+1}`;caption.textContent=d.photos[p].caption||`A little memory, ${p+1} of ${d.photos.length}`;counter.textContent=`${p+1} / ${d.photos.length}`;prev.disabled=p===0;nxt.disabled=p===d.photos.length-1};const prev=button('←',()=>{p--;update()},'wv-secondary');prev.setAttribute('aria-label','Previous photo');const nxt=button('→',()=>{p++;update()},'wv-secondary');nxt.setAttribute('aria-label','Next photo');add(card,img,caption);add(box,card,add(make('div','wv-gallery-nav'),prev,counter,nxt));update();onward()}}
+    else if(id==='letter'){head('For your eyes only','A letter for you.');const env=button('',()=>{env.remove();open.remove();const paper=make('article','wv-paper');add(paper,make('span','wv-kicker',`Dear ${name},`),make('p','',d.message.trim()||'Wishing you a day full of little joys and big smiles.'),make('p','signature',`With love, ${sender}`));box.append(paper);onward()},'wv-envelope');env.setAttribute('aria-label','Open birthday letter');add(env,make('span','wv-seal',theme[2]));const open=button('Break the seal',()=>env.click());add(box,env,open)}
+    else if(id==='secret'){head('A little extra','One last secret.','Not everything needs to be said out loud.');const unlock=button('Reveal hidden message',()=>{unlock.remove();add(box,make('div','wv-secret',d.secret));onward()});add(box,unlock)}
+    else if(id==='countdown'){head('Something to look forward to','Counting the moments.');const timer=make('div','wv-timer'),status=make('p','wv-sub');const blocks=['days','hours','mins','secs'].map(label=>{const b=make('b','','00');add(timer,add(make('span'),b,doc.createTextNode(label)));return b});const update=()=>{const target=new Date(d.date+'T00:00:00');let diff=Math.max(0,Math.floor((target-Date.now())/1000));const values=[Math.floor(diff/86400),Math.floor(diff/3600)%24,Math.floor(diff/60)%60,diff%60];blocks.forEach((b,i)=>b.textContent=String(values[i]).padStart(2,'0'));status.textContent=diff>0?'Until your special day (your local time).':'Your special day has arrived!'};add(box,timer,status);update();tick=win.setInterval(update,1000);onward()}
+    else{head('Here’s to you',`Happy birthday, ${name}!`,d.age?`Cheers to ${d.age} years of being wonderfully you.`:'May this next chapter be your favorite one yet.');add(box,make('div','wv-bigstar',theme[2]),make('p','wv-sub',`Made with love by ${sender}.`),button(index===scenes.length-1?'Celebrate again ↻':'Continue →',next));if(!reduce){const balloons=make('div','wv-balloons');balloons.setAttribute('aria-hidden','true');for(let j=0;j<8;j++){const balloon=make('i','wv-balloon');balloon.style.cssText=`left:${5+j*12}%;animation-delay:${j*.25}s;background:${['#f8d46b','#e7a1b1','#b2ceb2','#c4b7ff'][j%4]}`;balloons.append(balloon)}root.append(balloons)}confetti(true)}
+  }
+  render();return {dispose(){disposed=true;token++;stopMic();stopMusic();if(tick)win.clearInterval(tick);if(animationFrame)win.cancelAnimationFrame(animationFrame);pending.forEach(id=>win.clearTimeout(id));host.replaceChildren()},go,scenes:scenes.map(s=>s.id)};
+}
+</script>
+<script>
+/* Vendored QRCode for JavaScript, Kazuhiko Arase, MIT; see THIRD_PARTY_NOTICES.md. */
+window.WishQR=(function(){const modules={
+'./QR8bitByte':function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},
+'./QRBitBuffer':function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},
+'./QRErrorCorrectLevel':function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},
+'./QRMaskPattern':function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},
+'./QRMath':function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},
+'./QRMode':function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},
+'./QRPolynomial':function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},
+'./QRRSBlock':function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},
+'./QRUtil':function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},
+'./index':function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+},
+};const cache={};function req(id){if(!cache[id]){const m={exports:{}};cache[id]=m;modules[id](m,m.exports,req)}return cache[id].exports}return req("./index")})();
+</script>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), labels={gift:'Unwrap the gift',cake:'Make a wish',memories:'Memory lane',letter:'Birthday letter',secret:'Hidden message',countdown:'Countdown',final:'Grand finale'}, themes=[['royal','Emerald Deco','✦'],['love','Love Letter','♥'],['space','Star Map','✧'],['cute','Peach Party','✿'],['neon','Arcade','LVL'],['nostalgia','Paper Memories','❋']], messages={friend:'Here’s to another year of laughter, spontaneous plans and unforgettable moments. I hope today brings you everything that makes you smile.',best:'Life is a little brighter, a lot funnier, and so much better with you in it. Thank you for being my person. Happy birthday!',partner:'If I could wrap up all the little moments that make me love you, this page would never end. Happy birthday, my favorite person.',sibling:'From the silly arguments to our best memories, I wouldn’t trade any of it. Here’s to you and another amazing year.',parent:'Thank you for all the love, patience and little things you do. Today is all about celebrating you. Happy birthday!',other:'May this year bring you unexpected joys, beautiful memories and all the happiness you deserve.'};
+const defaults=()=>({name:'',sender:'',age:'',relationship:'friend',date:'',theme:'royal',message:messages.friend,secret:'',cake:'berry',candles:5,music:'none',audio:'',audioName:'',photos:[],scenes:Object.keys(labels).map(id=>({id,on:!['secret','countdown','memories'].includes(id)}))});
+const clean=(s,n)=>typeof s==='string'?s.slice(0,n):'', safeMedia=(s,kind,max)=>typeof s==='string'&&s.length<=max&&new RegExp('^data:'+kind+'/(?:[a-zA-Z0-9.+-]+);base64,[A-Za-z0-9+/=]+$').test(s)?s:'';
+function normalize(raw){const x=raw&&typeof raw==='object'?raw:{},d=defaults();for(const k of ['name','sender'])d[k]=clean(x[k],60);d.message=typeof x.message==='string'?clean(x.message,1200):d.message;d.secret=clean(x.secret,400);d.age=x.age!==''&&x.age!=null&&Number.isFinite(Number(x.age))?String(Math.max(1,Math.min(120,Math.floor(Number(x.age))))):'';d.date=typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&!isNaN(Date.parse(x.date))&&new Date(x.date+'T00:00:00Z').toISOString().slice(0,10)===x.date?x.date:'';d.relationship=Object.prototype.hasOwnProperty.call(messages,x.relationship)?x.relationship:'friend';d.theme=themes.some(t=>t[0]===x.theme)?x.theme:'royal';d.cake=['berry','chocolate','vanilla','matcha'].includes(x.cake)?x.cake:'berry';d.candles=Math.max(1,Math.min(12,Math.round(Number(x.candles)||5)));d.music=['none','original','custom'].includes(x.music)?x.music:'none';d.audio=safeMedia(x.audio,'audio',12000000);d.audioName=clean(x.audioName,100);d.photos=Array.isArray(x.photos)?x.photos.slice(0,8).map(p=>({src:safeMedia(p?.src,'image',3000000),caption:clean(p?.caption,160)})).filter(p=>p.src&&/^data:image\/(jpeg|png|webp|gif);/.test(p.src)):[];if(Array.isArray(x.scenes)){const seen=new Set();d.scenes=x.scenes.filter(s=>s&&Object.prototype.hasOwnProperty.call(labels,s.id)&&!seen.has(s.id)&&seen.add(s.id)).map(s=>({id:s.id,on:s.on===true}));for(const id of Object.keys(labels))if(!seen.has(id))d.scenes.push({id,on:false});}return d}
+let d=defaults(),instance,scene='gift',saveTimer,previewTimer,toastTimer,revision=0,dbPromise,ready=false,saveChain=Promise.resolve(), fullInstance, mediaEpoch=0, mediaPending=0, linkBusy=false, booted=false, recipientInstance;
+function notify(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3500)}
+const db=()=>dbPromise??=new Promise((resolve,reject)=>{try{const r=indexedDB.open('WishVerseStudio',1);r.onupgradeneeded=()=>r.result.createObjectStore('draft');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('Blocked'))}catch(e){reject(e)}});
+async function readDraft(){const b=await db();return new Promise((res,rej)=>{const r=b.transaction('draft').objectStore('draft').get('current');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function writeDraft(snapshot){const b=await db();return new Promise((res,rej)=>{const t=b.transaction('draft','readwrite');t.objectStore('draft').put(snapshot,'current');t.oncomplete=()=>res();t.onerror=()=>rej(t.error);t.onabort=()=>rej(t.error)})}
+function backupDraft(snapshot){try{localStorage.setItem("wishverse-draft-v1",JSON.stringify(snapshot));return true}catch(e){return false}}function draftRecord(){return {savedAt:Date.now(),project:normalize(d)}}function asRecord(value){return value&&typeof value==="object"?(value.project&&Number.isFinite(value.savedAt)?value:{savedAt:0,project:value}):null}
+function scheduleSave(){clearTimeout(saveTimer);$('saveStatus').textContent='Saving draft…';const r=++revision;saveTimer=setTimeout(()=>{const snapshot=draftRecord();const fallback=backupDraft(snapshot);saveChain=saveChain.catch(()=>{}).then(()=>timeout(writeDraft(snapshot))).then(()=>{if(r===revision)$('saveStatus').textContent='✓ Draft saved on this device'}).catch(()=>{if(r===revision)$('saveStatus').textContent=fallback?'✓ Draft saved in browser storage':'Local save unavailable. Download an editable project.'})},350)}
+function timeout(p,ms=1600){let t;return Promise.race([p,new Promise((_,reject)=>{t=setTimeout(()=>reject(Error('Storage timeout')),ms)})]).finally(()=>clearTimeout(t))}function active(data=d){return data.scenes.filter(s=>s.on&&(s.id!=='secret'||data.secret.trim())&&(s.id!=='countdown'||data.date)).map(s=>s.id)}
+function refreshPreview(){clearTimeout(previewTimer);const data=normalize(d),list=active(data);if(!list.length)list.push('final');if(!list.includes(scene))scene=list[0];$('jump').replaceChildren(...list.map(id=>{const op=document.createElement('option');op.value=id;op.textContent=labels[id];return op}));$('jump').value=scene;instance?.dispose();instance=mountExperience($('preview'),data,{start:list.indexOf(scene),notify,onScene:id=>{scene=id;$('jump').value=id}})}
+function changed(){if(!ready)return;scheduleSave();clearTimeout(previewTimer);previewTimer=setTimeout(refreshPreview,180);$('messageCount').textContent=`${d.message.length} / 1200`}
+function renderThemes(){$('themes').replaceChildren(...themes.map(([id,title,art])=>{const b=document.createElement('button');b.className='theme-card';b.type='button';b.setAttribute('aria-pressed',String(d.theme===id));const a=document.createElement('span');a.className='theme-art art-'+id;a.textContent=art;const t=document.createElement('span');t.className='theme-label';t.textContent=title;b.append(a,t);b.onclick=()=>{d.theme=id;renderThemes();changed();refreshPreview();$('themes').querySelector(`[aria-pressed=true]`)?.focus()};return b}))}
+function renderScenes(){$('scenes').replaceChildren(...d.scenes.map((s,i)=>{const row=document.createElement('div');row.className='scene-row';const label=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=s.on;check.onchange=()=>{s.on=check.checked;if(!active().length){s.on=true;check.checked=true;notify('Keep at least one playable scene enabled.');return}if(s.on&&((s.id==='secret'&&!d.secret.trim())||(s.id==='countdown'&&!d.date))){notify('Add content to make this scene appear in the experience.')}changed()};label.append(check,document.createTextNode(labels[s.id]+((s.id==='secret'&&!d.secret.trim())||(s.id==='countdown'&&!d.date)?' (add content)':'')));row.append(label);for(const [txt,step] of [['↑',-1],['↓',1]]){const b=document.createElement('button');b.className='iconbtn';b.textContent=txt;b.disabled=i+step<0||i+step>=d.scenes.length;b.setAttribute('aria-label',`Move ${labels[s.id]} ${step<0?'up':'down'}`);b.onclick=()=>{[d.scenes[i],d.scenes[i+step]]=[d.scenes[i+step],d.scenes[i]];renderScenes();changed();};row.append(b)}return row}))}
+function renderPhotos(){$('photoGrid').replaceChildren(...d.photos.map((p,i)=>{const row=document.createElement('div');row.className='photo-item';const img=new Image();img.src=p.src;img.alt='Memory '+(i+1);const input=document.createElement('input');input.placeholder='Add caption';input.maxLength=160;input.value=p.caption;input.setAttribute('aria-label','Caption for photo '+(i+1));input.oninput=()=>{p.caption=input.value;changed()};const b=document.createElement('button');b.textContent='×';b.setAttribute('aria-label','Remove photo '+(i+1));b.onclick=()=>{d.photos.splice(i,1);renderPhotos();changed()};row.append(img,input,b);return row}))}
+const fieldIds=['name','sender','age','relationship','date','message','secret','cake','candles','music'];function sync(){for(const id of fieldIds)$(id).value=d[id];$('audioPick').classList.toggle('hidden',d.music!=='custom');$('audioName').textContent=d.audioName;renderThemes();renderScenes();renderPhotos();$('messageCount').textContent=`${d.message.length} / 1200`;refreshPreview()}
+for(const id of fieldIds)$(id).addEventListener('input',()=>{const old=d[id];d[id]=$(id).value;if(id==='candles'){if(d[id]==='')return;d[id]=Math.max(1,Math.min(12,Math.round(Number(d[id])||5)))}if(id==='secret'||id==='date'){const s=d.scenes.find(s=>s.id===(id==='date'?'countdown':'secret'));if(d[id]&&!old&&s&&!s.on)s.on=true;renderScenes()}if(id==='music')$('audioPick').classList.toggle('hidden',d.music!=='custom');if(id==='relationship'&&d.message===messages[old]){d.message=messages[d.relationship];$('message').value=d.message}changed()});$('candles').addEventListener('change',()=>{d.candles=normalize(d).candles;$('candles').value=d.candles;changed()});$('age').addEventListener('change',()=>{d.age=normalize(d).age;$('age').value=d.age;changed()});$('template').onclick=()=>{d.message=messages[d.relationship];$('message').value=d.message;changed();notify('Message idea added — make it yours.')};
+async function photoData(f){if(f.size>25*1024*1024)throw Error('Photo exceeds 25 MB');const url=URL.createObjectURL(f);try{const img=new Image();img.src=url;await img.decode();const ratio=Math.min(1,1200/Math.max(img.naturalWidth,img.naturalHeight));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.naturalWidth*ratio));c.height=Math.max(1,Math.round(img.naturalHeight*ratio));const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8)}finally{URL.revokeObjectURL(url)}}
+function mediaState(delta){mediaPending=Math.max(0,mediaPending+delta);for(const id of ['publish','publish2','shareTab','downloadHTML','makeLink','saveProject','fullPreview'])$(id).disabled=mediaPending>0||(id==='makeLink'&&linkBusy);if(mediaPending)$('saveStatus').textContent='Preparing uploaded media…';}
+$('photos').onchange=async e=>{const files=Array.from(e.target.files),epoch=mediaEpoch;e.target.value='';if(!files.length)return;mediaState(1);try{for(const f of files){if(epoch!==mediaEpoch)break;if(d.photos.length>=8){notify('Eight photos maximum.');break}try{const src=await photoData(f);if(epoch!==mediaEpoch)break;if(d.photos.length>=8)break;if(!d.photos.length)d.scenes.find(s=>s.id==='memories').on=true;d.photos.push({src,caption:''})}catch(err){notify('Could not import '+f.name)}}if(epoch===mediaEpoch){renderPhotos();renderScenes();changed();}}finally{mediaState(-1)}};
+$('audio').onchange=async e=>{const f=e.target.files[0],epoch=mediaEpoch;e.target.value='';if(!f)return;if(f.size>8*1024*1024||!f.type.startsWith('audio/')){notify('Choose a supported audio file under 8 MB.');return}mediaState(1);try{const src=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result));r.onerror=()=>reject(r.error);r.readAsDataURL(f)});if(epoch!==mediaEpoch)return;d.audio=src;d.audioName=f.name;d.music='custom';$('music').value='custom';$('audioName').textContent=f.name;changed();}catch(e){notify('Could not read audio.')}finally{mediaState(-1)}};
+function setView(view){$('layout').dataset.view=view;$('editTab').setAttribute('aria-pressed',String(view==='edit'));$('previewTab').setAttribute('aria-pressed',String(view==='preview'));if(view==='preview')refreshPreview();window.scrollTo(0,0)}$('editTab').onclick=()=>setView('edit');$('previewTab').onclick=()=>setView('preview');$('editJump').onclick=e=>{e.preventDefault();setView('edit')};$('shareTab').onclick=()=>publish();
+$('device').onclick=()=>{const p=$('preview').classList.toggle('phone');$('device').textContent=p?'Desktop':'Phone';$('device').setAttribute('aria-pressed',String(p))};$('restart').onclick=()=>{scene=active()[0]||'final';refreshPreview()};$('jump').onchange=()=>{scene=$('jump').value;refreshPreview()};
+function base64(bytes){let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function from64(s){if(!/^[A-Za-z0-9_-]+$/.test(s))throw Error('Invalid data');return Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))}
+const enc=new TextEncoder(),dec=new TextDecoder();async function encodeLink(data){const bytes=enc.encode(JSON.stringify(data));if(typeof CompressionStream!=='undefined'){try{const zip=new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());if(zip.length<bytes.length)return 'g'+base64(zip)}catch(e){}}return 'j'+base64(bytes)}
+async function decodeLink(s){if(s.length>18000)throw Error('Link too large');let bytes=from64(s.slice(1));if(s[0]==='g'){if(typeof DecompressionStream==='undefined')throw Error('This browser cannot decompress this link');const reader=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')).getReader();let total=0,parts=[];while(true){const {done,value}=await reader.read();if(done)break;total+=value.length;if(total>50000){await reader.cancel();throw Error('Link too large')}parts.push(value)}bytes=new Uint8Array(total);let at=0;for(const p of parts){bytes.set(p,at);at+=p.length}}else if(s[0]!=='j')throw Error('Unknown link format');return normalize(JSON.parse(dec.decode(bytes)))}
+function download(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function filename(){return (d.name||'birthday').trim().replace(/[^a-z0-9_-]+/gi,'-').slice(0,45)||'birthday'}
+function exportHTML(){const payload=base64(enc.encode(JSON.stringify(normalize(d))));const css=$('experience-css').textContent;const code=$('experience-code').textContent;return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A little birthday surprise | WishVerse</title><style>body{margin:0}'+css+'</style></head><body><main id="experience"></main><script>'+code+'\nconst data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob("'+payload.replace(/-/g,'+').replace(/_/g,'/')+'"),c=>c.charCodeAt(0))));mountExperience(document.getElementById("experience"),data,{recipient:true,notify:t=>{const e=document.createElement("p");e.textContent=t;e.setAttribute("role","status");e.style.cssText="position:fixed;bottom:12px;left:12px;right:12px;text-align:center;background:#fff;color:#222;padding:10px;z-index:99";document.body.append(e);setTimeout(()=>e.remove(),3500)}});<\/script></body></html>'}
+$('downloadHTML').onclick=()=>{download('wishverse-'+filename()+'.html',new Blob([exportHTML()],{type:'text/html;charset=utf-8'}));$('shareNote').textContent='Full birthday HTML requested. Send the downloaded file; the recipient must open it in a browser.'};$('fullPreview').onclick=()=>{fullInstance?.dispose();instance?.dispose();instance=null;$('fullOverlay').hidden=false;$('studio').inert=true;document.body.style.overflow='hidden';fullInstance=mountExperience($('fullHost'),normalize(d),{recipient:true,notify});$('closeFull').focus()};function closeFull(){if($('fullOverlay').hidden)return;fullInstance?.dispose();fullInstance=null;$('fullOverlay').hidden=true;$('studio').inert=false;document.body.style.overflow='';refreshPreview();$('fullPreview').focus()}$('closeFull').onclick=closeFull;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeFull()});
+$('saveProject').onclick=()=>download('wishverse-'+filename()+'.json',new Blob([JSON.stringify({format:'wishverse-v1',project:normalize(d)},null,2)],{type:'application/json'}));$('importBtn').onclick=()=>$('importProject').click();$('importProject').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{if(f.size>36*1024*1024)throw Error('Too large');const obj=JSON.parse(await f.text());if(obj.format!=='wishverse-v1'||!obj.project)throw Error('Invalid project');mediaEpoch++;d=normalize(obj.project);scene='gift';sync();changed();notify('Project imported.')}catch(e){notify('Invalid or oversized WishVerse project.')}};
+function publish(){const dialog=$('shareDialog');if(!dialog.open){$('linkResult').hidden=true;$('qrWrap').hidden=true;$('shareNote').textContent='';if(location.protocol==='file:')$('shareNote').textContent='Local mode: download the full HTML now, or enter your published website address for a public link.';if(!$('shareBase').value&&/^https?:$/.test(location.protocol))$('shareBase').value=location.href.split('#')[0];dialog.showModal()}}$('publish').onclick=publish;$('publish2').onclick=publish;
+$('makeLink').onclick=async()=>{if(linkBusy)return;linkBusy=true;$('makeLink').disabled=true;$('linkResult').hidden=true;$('qrWrap').hidden=true;try{const base=new URL($('shareBase').value.trim());if(!['https:','http:'].includes(base.protocol)||base.username||base.password)throw Error();const data=normalize(d);const hadMedia=data.photos.length||data.music==='custom';data.photos=[];data.audio='';data.audioName='';if(data.music==='custom')data.music='none';base.hash='w='+await encodeLink(data);const local=/^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(base.hostname);const link=base.href;if(link.length>12000)throw Error('Link exceeds safe sharing size. Use HTML instead.');$('shareURL').value=link;$('linkResult').hidden=false;$('qrWrap').hidden=true;$('nativeShare').hidden=!navigator.share;$('shareNote').textContent=(local?'Local address: only devices that can reach this server can open it. ':'')+(hadMedia?'Uploaded photos/audio are excluded. Use full HTML to include them. ':'')+(link.length>2000?'This is a long link; some messaging apps may truncate it.':'Link contains your text and settings; anyone with it can view them.')}catch(e){$('shareNote').textContent=e.message&&e.message.includes('Link exceeds')?e.message:'Enter a valid public HTTP(S) address for your deployed WishVerse page.';$('linkResult').hidden=true}finally{linkBusy=false;$('makeLink').disabled=mediaPending>0}};
+$('copyLink').onclick=async()=>{try{await navigator.clipboard.writeText($('shareURL').value);notify('Link copied.')}catch(e){$('shareURL').focus();$('shareURL').select();try{if(document.execCommand('copy'))notify('Link copied.');else notify('Select and copy the link manually.')}catch(e){notify('Select and copy the link manually.')}}};$('nativeShare').onclick=async()=>{try{await navigator.share({title:'A birthday surprise',url:$('shareURL').value})}catch(e){if(e.name!=='AbortError')notify('Sharing unavailable. Copy the link instead.')}};
+$('makeQR').onclick=()=>{try{const url=$('shareURL').value;if(url.length>2300)throw Error();const q=new WishQR(-1,1);q.addData(url);q.make();const n=q.getModuleCount(),s=Math.max(3,Math.floor(480/(n+8))),c=$('qrCanvas');c.width=c.height=(n+8)*s;const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#000';for(let r=0;r<n;r++)for(let col=0;col<n;col++)if(q.isDark(r,col))ctx.fillRect((col+4)*s,(r+4)*s,s,s);$('qrWrap').hidden=false}catch(e){$('qrWrap').hidden=true;notify('Link is too long for a practical QR code. Copy the link instead.')}};$('saveQR').onclick=()=>$('qrCanvas').toBlob(b=>{if(b)download('wishverse-qr.png',b)},'image/png');
+$('about').onclick=()=>$('aboutDialog').showModal();document.querySelectorAll('dialog .close').forEach(b=>b.onclick=()=>b.closest('dialog').close());$('reset').onclick=()=>{if(confirm('Start a new creation? The current draft will be replaced.')){mediaEpoch++;d=defaults();scene='gift';sync();changed();notify('Fresh canvas ready.')}};
+async function init(){const hash=location.hash;recipientInstance?.dispose();recipientInstance=null;if(hash.startsWith('#w=')){try{const data=await decodeLink(hash.slice(3));if(location.hash!==hash)return;closeFull();instance?.dispose();instance=null;$('studio').hidden=true;$('recipient').hidden=false;document.title='A birthday surprise | WishVerse';recipientInstance=mountExperience($('recipient'),data,{recipient:true,notify});return}catch(e){if(location.hash!==hash)return;notify('This birthday link is invalid or unsupported. Opening the studio instead.')}}$('studio').hidden=false;$('recipient').hidden=true;document.title='WishVerse — Make a birthday worth opening';if(booted){refreshPreview();return}booted=true;ready=true;sync();const initialRevision=revision;try{let stored,local,dbFailed=false;try{stored=asRecord(await timeout(readDraft()))}catch(e){dbFailed=true}try{local=asRecord(JSON.parse(localStorage.getItem('wishverse-draft-v1')||'null'))}catch(e){}if(local&&(!stored||local.savedAt>=stored.savedAt))stored=local;if(dbFailed&&!stored)throw Error('Storage unavailable');if(stored&&revision===initialRevision){d=normalize(stored.project);sync()}if(revision===initialRevision)$('saveStatus').textContent=stored?'✓ Restored local draft':'Your draft will save automatically.'}catch(e){if(revision===initialRevision)$('saveStatus').textContent='Local save unavailable. Download an editable project.'}}
+window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#w=')||$('studio').hidden)init()});
+window.addEventListener('pagehide',()=>{if(ready&&revision){clearTimeout(saveTimer);backupDraft(draftRecord())}});
+init();
+})();
+</script></body></html>
